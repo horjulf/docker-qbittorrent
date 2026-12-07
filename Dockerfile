@@ -1,4 +1,4 @@
-ARG OS_TAG=3.24
+ARG OS_TAG=3.25
 
 # Runtime
 FROM sc4h/alpine-s6overlay:${OS_TAG}
